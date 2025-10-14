@@ -27,4 +27,4 @@ public class GenericPackage {
   }
   
 }
-/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.modelsnippet.primarykeymanager.example1.generic,5xKUcy2+MAyLa/fHfjI49E4GwRo=] */
+/* Actifsource ID=[c1a07b92-fc09-11e0-b756-0dc1d96a76cb,ch.actifsource.example.modelsnippet.primarykeymanager.example1.generic,Y1AqKjw1bRWJQLhSdXaf8xVA0CY=] */
