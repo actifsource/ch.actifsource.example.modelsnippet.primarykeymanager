@@ -24,6 +24,10 @@ public class OwnPrimaryKeyManager extends DynamicResource implements IOwnPrimary
     super(IOwnPrimaryKeyManager.TYPE_ID);
   }
   
+  public OwnPrimaryKeyManager(ch.actifsource.core.Resource resource) {
+    super(resource, IOwnPrimaryKeyManager.TYPE_ID);
+  }
+  
   public OwnPrimaryKeyManager(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IOwnPrimaryKeyManager.TYPE_ID);
   }
@@ -108,4 +112,4 @@ public class OwnPrimaryKeyManager extends DynamicResource implements IOwnPrimary
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,b508955a-bec7-11eb-a569-918f3c9a692e,Z1Fr7o63GRKR2ZRx2kVtiTZwuyE=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,b508955a-bec7-11eb-a569-918f3c9a692e,PAd0hQBL+pA/O5NdpKpT1xq16k4=] */

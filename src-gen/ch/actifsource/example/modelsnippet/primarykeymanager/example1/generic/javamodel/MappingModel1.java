@@ -24,6 +24,10 @@ public class MappingModel1 extends DynamicResource implements IMappingModel1 {
     super(IMappingModel1.TYPE_ID);
   }
   
+  public MappingModel1(ch.actifsource.core.Resource resource) {
+    super(resource, IMappingModel1.TYPE_ID);
+  }
+  
   public MappingModel1(IDynamicResourceRepository resourceRepository, ch.actifsource.core.Resource resource) {
     super(resourceRepository, resource, IMappingModel1.TYPE_ID);
   }
@@ -78,4 +82,4 @@ public class MappingModel1 extends DynamicResource implements IMappingModel1 {
   }
   
 }
-/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,7d354399-98d5-11ea-8ef1-cb1cd2be9da3,v9Yps74YRjr3S6vpSA3ye06wgV0=] */
+/* Actifsource ID=[4d723cb5-db37-11de-82b8-17be2e034a3b,7d354399-98d5-11ea-8ef1-cb1cd2be9da3,+ZY2qaH08+HI79akijyB5dZnaFk=] */
